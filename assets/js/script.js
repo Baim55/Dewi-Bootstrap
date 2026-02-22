@@ -31,19 +31,19 @@ class Service {
 
 let allService = [
   new Service(
-    "http://127.0.0.1:5501/assets/img/services-1.jpg",
+    "assets/img/services-1.jpg",
     "bi bi-activity",
     "Nesciunt Mete",
     "Provident nihil minus qui consequatur non omnis maiores. Eos accusantium minus dolores iure perferendis.",
   ),
   new Service(
-    "http://127.0.0.1:5501/assets/img/services-2.jpg",
+    "assets/img/services-2.jpg",
     "bi bi-broadcast",
     "Eosle Commodi",
     "Ut autem aut autem non a. Sint sint sit facilis nam iusto sint. Libero corrupti neque eum hic non ut nesciunt dolorem.",
   ),
   new Service(
-    "http://127.0.0.1:5501/assets/img/services-3.jpg",
+    "assets/img/services-3.jpg",
     "bi bi-easel",
     "Ledo Markt",
     "Ut excepturi voluptatem nisi sed. Quidem fuga consequatur. Minus ea aut. Vel qui id voluptas adipisci eos earum corrupti.",
